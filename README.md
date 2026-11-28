@@ -18,3 +18,13 @@ An air-gapped, privacy-first personal AI desktop assistant with local LLM chat, 
    ```bash
    ollama pull phi3
    ollama pull llava
+
+
+   cd agent-backend
+npm install
+node server.js
+
+
+cd offline-agent-ui
+npm install
+npm run dev
