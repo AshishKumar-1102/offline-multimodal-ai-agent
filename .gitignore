@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Local SQLite database & temporary uploads
+*.db
+*.sqlite
+uploads/
+
+# Build & environment files
+dist/
+.env
+.DS_Store
